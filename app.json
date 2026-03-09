@@ -3,24 +3,20 @@
     "name": "Hospital PHR",
     "slug": "hospital_phr_mobile",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/latest_icon.png",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
-      "image": "./assets/splash.png",
+      "image": "./assets/icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
+      "backgroundColor": "#1976D2"
     },
     "android": {
+      "package": "com.raghu.phr.app", 
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/latest_icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "package": "com.raghu.hospitalphr", // <--- MUST BE UNIQUE
-      "versionCode": 1 // <--- ADD THIS
+        "backgroundColor": "#1976D2"
+      }
     }
   }
 }
