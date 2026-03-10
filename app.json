@@ -8,13 +8,13 @@
     "splash": {
       "image": "./assets/icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#1976D2"
+      "backgroundColor": "#ffffff"
     },
     "android": {
-      "package": "com.raghu.phr.app", 
+      "package": "com.hospital.phr.app",
       "versionCode": 1,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/latest_icon.png",
+        "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#1976D2"
       }
     }
