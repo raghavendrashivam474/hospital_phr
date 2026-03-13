@@ -3,7 +3,7 @@
     "name": "Hospital PHR",
     "slug": "hospital_phr_mobile",
     "version": "1.0.0",
-    "icon": "./assets/images/icon.png", 
+    "icon": "./assets/images/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
       "image": "./assets/images/icon.png",
@@ -15,6 +15,11 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#1976D2"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9c0bcac7-5043-4a2f-82ba-4e0e6bc8c24b"
       }
     }
   }
